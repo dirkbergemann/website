@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dirk Bergemann · Economic Theory, Yale University</title>
+<meta name="description" content="Dirk Bergemann, Douglass and Marion Campbell Professor of Economics at Yale University. Research on mechanism design, information design, and the economics of data, digital platforms, and artificial intelligence.">
+<meta property="og:title" content="Dirk Bergemann">
+<meta property="og:description" content="Mechanism design, information design, and the economics of data, digital platforms, and artificial intelligence.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap nav-inner">
+    <a class="nav-name" href="#top">Dirk Bergemann</a>
+    <div class="nav-links">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#current">In&nbsp;Progress</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Economic Theory · Yale University</p>
+      <h1>Markets are built on information.</h1>
+      <p class="lede">I study how information shapes markets — mechanism design, information design, and the economics of data, digital platforms, and artificial intelligence.</p>
+      <p class="affil">
+        <b>Douglass and Marion Campbell Professor of Economics, Yale University</b><br>
+        Cowles Foundation · Center for Algorithms, Data and Market Design at Yale (CADMY) · Amazon Scholar
+      </p>
+    </div>
+    <figure class="tri">
+      <svg id="triSvg" viewBox="0 0 460 400" role="group" aria-label="Interactive diagram of the surplus triangle from The Limits of Price Discrimination: every division of surplus inside the triangle is achievable by some market segmentation.">
+        <line x1="60" y1="340" x2="440" y2="340" stroke="var(--rule)" stroke-width="1.5"/>
+        <line x1="60" y1="340" x2="60" y2="20" stroke="var(--rule)" stroke-width="1.5"/>
+        <polygon id="triShape" points="150,340 420,340 150,70" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5"/>
+        <line id="gx" x1="240" y1="200" x2="240" y2="340" stroke="var(--ps)" stroke-width="1" stroke-dasharray="3 4" pointer-events="none"/>
+        <line id="gy" x1="240" y1="200" x2="60" y2="200" stroke="var(--cs)" stroke-width="1" stroke-dasharray="3 4" pointer-events="none"/>
+        <circle id="dot" cx="240" cy="200" r="7" fill="var(--accent)" stroke="var(--paper)" stroke-width="2" tabindex="0" role="slider" aria-label="Division of surplus" aria-valuemin="0" aria-valuemax="100" aria-valuenow="37"/>
+        <g font-family="Archivo, sans-serif" font-size="11" fill="var(--faint)">
+          <text x="150" y="358" text-anchor="middle">π*</text>
+          <text x="420" y="358" text-anchor="middle">W*</text>
+          <text x="54" y="74" text-anchor="end">W*−π*</text>
+          <text x="250" y="378" text-anchor="middle" letter-spacing="1.5">PRODUCER SURPLUS</text>
+          <text x="24" y="205" text-anchor="middle" transform="rotate(-90 24 205)" letter-spacing="1.5">CONSUMER SURPLUS</text>
+        </g>
+      </svg>
+      <div class="tri-readout" aria-hidden="true">
+        <span class="chip"><span class="swatch" style="background: var(--cs);"></span>Consumer&nbsp;surplus <span class="val" id="csVal"></span></span>
+        <span class="chip"><span class="swatch" style="background: var(--ps);"></span>Producer&nbsp;surplus <span class="val" id="psVal"></span></span>
+      </div>
+      <figcaption><b>The surplus triangle.</b> Drag the point: every division of surplus inside the triangle is achievable by some segmentation of the market — the central result of <i>The Limits of Price Discrimination</i> (with Brooks and Morris, <i>American Economic Review</i> 2015).</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+<section id="research">
+  <div class="wrap">
+    <h2>Research programs</h2>
+    <p class="section-note">Long-running lines of work, each developed over a sequence of papers with recurring co-authors.</p>
+    <div class="programs">
+      <div class="program">
+        <h3>Robust mechanism design</h3>
+        <p>Mechanisms that perform well without strong common-knowledge assumptions — design that is robust to the designer's uncertainty about beliefs.</p>
+        <span class="with">with Stephen Morris</span>
+      </div>
+      <div class="program">
+        <h3>Information design</h3>
+        <p>Bayes correlated equilibrium and the comparison of information structures: what information can do to equilibrium outcomes, and who gains from it.</p>
+        <span class="with">with Stephen Morris</span>
+      </div>
+      <div class="program">
+        <h3>Price discrimination &amp; market segmentation</h3>
+        <p>The limits of price discrimination, screening with persuasion, and a consumer-surplus perspective on how markets can be segmented.</p>
+        <span class="with">with Brooks, Morris, Heumann, Wang</span>
+      </div>
+      <div class="program">
+        <h3>Dynamic mechanism design</h3>
+        <p>Learning, experimentation, and intertemporal incentives — allocation when information arrives over time.</p>
+        <span class="with">with Juuso Välimäki</span>
+      </div>
+      <div class="program">
+        <h3>Economics of data &amp; digital platforms</h3>
+        <p>Data markets, digital advertising auctions, platform competition, and the consequences of privacy regulation.</p>
+        <span class="with">with Alessandro Bonatti</span>
+      </div>
+      <div class="program">
+        <h3>Economics of AI &amp; large language models</h3>
+        <p>Token allocation, fine-tuning, and optimal pricing for language models; algorithmic bidding and AI-powered recommendations.</p>
+        <span class="with">with Bonatti, Smolin</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="publications">
+  <div class="wrap">
+    <h2>Selected recent publications</h2>
+    <p class="section-note">A selection from recent years. The complete lists are on the <a href="https://campuspress.yale.edu/dirkbergemann/publications/">publications page</a> and at the Cowles Foundation.</p>
+    <div class="pub-list">
+      <div class="pub">
+        <span class="year">2026</span>
+        <div>
+          <p class="title"><a href="https://cowles.yale.edu/research/cfdp-2498-screening-and-segmenting-consumer-surplus-perspective">Screening and Segmenting: A Consumer Surplus Perspective</a></p>
+          <p class="meta">with Tibor Heumann and Michael C. Wang · <span class="journal">American Economic Review</span></p>
+        </div>
+      </div>
+      <div class="pub">
+        <span class="year">forth.</span>
+        <div>
+          <p class="title"><a href="https://cowles.yale.edu/sites/default/files/2025-03/d2338r3.pdf">Screening with Persuasion</a></p>
+          <p class="meta">with Tibor Heumann and Stephen Morris · <span class="journal">Journal of Political Economy</span></p>
+        </div>
+      </div>
+      <div class="pub">
+        <span class="year">forth.</span>
+        <div>
+          <p class="title"><a href="https://cowles.yale.edu/sites/default/files/2023-07/d2367.pdf">How Do Digital Advertising Auctions Impact Product Prices?</a></p>
+          <p class="meta">with Alessandro Bonatti and Nicholas Wu · <span class="journal">Review of Economic Studies</span></p>
+        </div>
+      </div>
+      <div class="pub">
+        <span class="year">forth.</span>
+        <div>
+          <p class="title"><a href="https://campuspress.yale.edu/dirkbergemann/files/2025/05/Marketing-Science-Submission-Jan-17.pdf">The Intended and Unintended Consequences of Privacy Regulation for Consumer Marketing</a></p>
+          <p class="meta">with Jean-Pierre Dubé et al. · <span class="journal">Marketing Science</span></p>
+        </div>
+      </div>
+      <div class="pub">
+        <span class="year">forth.</span>
+        <div>
+          <p class="title"><a href="https://cowles.yale.edu/sites/default/files/2024-05/d2373r1.pdf">On the Alignment of Consumer Surplus and Total Surplus under Competitive Price Discrimination</a></p>
+          <p class="meta">with Benjamin Brooks and Stephen Morris · <span class="journal">American Economic Journal: Microeconomics</span></p>
+        </div>
+      </div>
+      <div class="pub">
+        <span class="year">forth.</span>
+        <div>
+          <p class="title"><a href="https://cowles.yale.edu/research/cfdp-2429-bidding-budgets-algorithmic-and-data-driven-bids-digital-advertising">Bidding with Budgets: Algorithmic and Data-Driven Bids in Digital Advertising</a></p>
+          <p class="meta">with Alessandro Bonatti and Nicholas Wu · <span class="journal">International Journal of Industrial Organization</span></p>
+        </div>
+      </div>
+      <div class="pub">
+        <span class="year">2025</span>
+        <div>
+          <p class="title"><a href="https://cowles.yale.edu/sites/default/files/2025-03/d2418r1.pdf">Data-Driven Mechanism Design: Jointly Eliciting Preferences and Information</a></p>
+          <p class="meta">with Bojko, Dütting, Paes Leme, Xu, and Zuo · <span class="journal">ACM Conference on Economics and Computation</span></p>
+        </div>
+      </div>
+      <div class="pub">
+        <span class="year">2025</span>
+        <div>
+          <p class="title"><a href="https://cowles.yale.edu/sites/default/files/2025-02/d2425.pdf">The Economics of Large Language Models: Token Allocation, Fine-Tuning and Optimal Pricing</a></p>
+          <p class="meta">with Alessandro Bonatti and Alex Smolin · <span class="journal">ACM Conference on Economics and Computation</span></p>
+        </div>
+      </div>
+      <div class="pub">
+        <span class="year">2024</span>
+        <div>
+          <p class="title"><a href="https://cowles.yale.edu/sites/default/files/2023-04/d2343r.pdf">Data, Competition, and Digital Platforms</a></p>
+          <p class="meta">with Alessandro Bonatti · <span class="journal">American Economic Review</span></p>
+        </div>
+      </div>
+      <div class="pub">
+        <span class="year">2024</span>
+        <div>
+          <p class="title"><a href="https://cowles.yale.edu/sites/default/files/2024-01/d2376.pdf">A Unified Approach to Second and Third Degree Price Discrimination</a></p>
+          <p class="meta">with Tibor Heumann and Michael C. Wang · <span class="journal">ACM Conference on Economics and Computation</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="current">
+  <div class="wrap">
+    <h2>Work in progress</h2>
+    <p class="section-note">Current working papers are collected on the <a href="https://campuspress.yale.edu/dirkbergemann/research/working-papers/">working papers page</a> and in the Cowles Foundation discussion paper series.</p>
+    <div class="current">
+      <div class="cw">
+        <span class="stage">Under revision</span>
+        <h3>The Impact of Information on Equilibrium Outcomes</h3>
+        <p>with Stephen Morris and Rafael Veiel</p>
+      </div>
+      <div class="cw">
+        <span class="stage">Journal version</span>
+        <h3>The Economics of Large Language Models</h3>
+        <p>with Alessandro Bonatti and Alex Smolin</p>
+      </div>
+      <div class="cw">
+        <span class="stage">Working papers</span>
+        <h3>Auctions, trade, and AI</h3>
+        <p>Soft-floor auctions, training language models for bilateral trade, cloud computing pricing, and AI-powered recommendations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="teaching">
+  <div class="wrap two-col">
+    <div>
+      <h2>Teaching</h2>
+      <p>Graduate microeconomic theory (Econ 5501b) at Yale, alongside advising of doctoral students in economic theory. Materials, past courses, and student information are on the teaching pages.</p>
+      <ul class="links-list">
+        <li><a href="https://campuspress.yale.edu/dirkbergemann/teaching/">Teaching →</a></li>
+        <li><a href="https://campuspress.yale.edu/dirkbergemann/graduate-students/">Graduate students →</a></li>
+        <li><a href="https://campuspress.yale.edu/dirkbergemann/talks/">Selected talks →</a></li>
+      </ul>
+    </div>
+    <div id="contact">
+      <h2>Contact</h2>
+      <p>Department of Economics, Yale University<br>
+      87 Trumbull Street, Room B333, New Haven, CT<br>
+      <a href="mailto:dirk.bergemann@yale.edu">dirk.bergemann@yale.edu</a> · (203) 432-3592</p>
+      <ul class="links-list">
+        <li><a href="https://campuspress.yale.edu/dirkbergemann/">Original homepage →</a></li>
+        <li><a href="https://campuspress.yale.edu/dirkbergemann/cv/">Short bio / CV →</a></li>
+        <li><a href="https://campuspress.yale.edu/dirkbergemann/research/my-co-authors/">Co-authors →</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Dirk Bergemann · Yale University · Administrative assistant: Kerry DeDomenico (<a href="mailto:kerry.dedomenico@yale.edu">kerry.dedomenico@yale.edu</a>)</div>
+</footer>
+
+<script src="assets/triangle.js"></script>
+</body>
+</html>
