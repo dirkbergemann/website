@@ -99,6 +99,8 @@ h2 { font-size: 1.7rem; font-weight: 500; margin: 0 0 8px; text-wrap: balance; }
 .cw { border: 1px solid var(--rule); background: var(--card); padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 8px; }
 .cw .stage { font-family: var(--sans); font-size: .68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: var(--accent); background: var(--accent-soft); align-self: flex-start; padding: 3px 8px; border-radius: 3px; }
 .cw h3 { font-size: 1.05rem; font-weight: 600; margin: 4px 0 0; }
+.cw h3 a { color: inherit; text-decoration: none; }
+.cw h3 a:hover { color: var(--accent); text-decoration: underline; }
 .cw p { font-size: .9rem; color: var(--muted); margin: 0; }
 
 .two-col { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 56px; }
