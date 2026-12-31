@@ -10,8 +10,6 @@
   color-scheme: light dark;
   --paper: #FAFBFD; --ink: #16202C; --muted: #4F6073; --faint: #5E7085;
   --accent: #0F4C81; --accent-soft: #E3ECF5; --on-accent: #FFFFFF;
-  --cs: #5C9BD6; /* consumer surplus */
-  --ps: #0F4C81; /* producer surplus */
   --rule: #D3DCE6; --card: #FFFFFF;
   --band: #0E2C4A; --band-ink: #F2F6FB; --band-muted: #B3C5D8; --band-rule: #34506D; --band-mark: #9CC7F0;
   --serif: "STIX Two Text", "Times New Roman", Georgia, serif;
@@ -21,8 +19,7 @@
   :root {
     --paper: #0D1520; --ink: #E6ECF3; --muted: #A3B4C6; --faint: #8EA1B5;
     --accent: #7FB2E5; --accent-soft: #14253A; --on-accent: #0D1520;
-    --cs: #CFE3F7; --ps: #7FB2E5;
-    --rule: #26374A; --card: #1B2C40; --band: #12345A;
+      --rule: #26374A; --card: #1B2C40; --band: #12345A;
   }
 }
 
@@ -43,7 +40,6 @@ h1, h2, h3 { font-weight: 400; text-wrap: balance; margin: 0; }
 h1 { font-size: clamp(2.7rem, 5.4vw, 4.6rem); letter-spacing: -.035em; line-height: .98; }
 h2 { font-size: clamp(2.1rem, 4vw, 3.4rem); letter-spacing: -.028em; line-height: 1.04; }
 .big { font-size: 1.16rem; line-height: 1.6; color: var(--muted); max-width: 38em; margin: 26px 0 0; overflow-wrap: break-word; }
-.aside { font-family: var(--sans); font-size: .86rem; line-height: 1.6; color: var(--faint); max-width: 44em; margin: 22px 0 0; }
 
 /* nav */
 nav {
@@ -96,19 +92,6 @@ section { padding: 104px 0; }
 .focus-list a { display: flex; justify-content: space-between; gap: 16px; padding: 15px 0; border-bottom: 1px solid var(--rule); color: var(--ink); text-decoration: none; }
 .focus-list a::after { content: "↗"; font-family: var(--sans); color: var(--accent); }
 .focus-list a:hover { color: var(--accent); }
-
-/* surplus triangle */
-.result { border-top: 1px solid var(--rule); }
-.tri { margin: 0; }
-.tri svg { width: 100%; height: auto; display: block; }
-#triShape { cursor: crosshair; touch-action: none; }
-#dot { cursor: grab; touch-action: none; }
-#dot:focus { outline: none; }
-#dot:focus-visible { stroke: var(--cs); stroke-width: 4; }
-.tri-readout { display: flex; flex-wrap: wrap; gap: 6px 26px; margin-top: 14px; font-family: var(--sans); font-size: .86rem; }
-.chip { display: flex; align-items: center; gap: 8px; color: var(--muted); }
-.swatch { width: 10px; height: 10px; border-radius: 2px; }
-.val { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--ink); }
 
 /* publications */
 .tint { background: var(--accent-soft); }
