@@ -14,7 +14,8 @@
   entries.forEach(function (el) { el.text = plain(el.textContent); });
 
   function show() {
-    var words = plain(q.value).split(/\s+/).filter(Boolean);
+    var phrase = plain(q.value).trim().match(/^"(.+)"$/); // a search in quotation marks matches the exact phrase
+    var words = phrase ? [phrase[1]] : plain(q.value).split(/\s+/).filter(Boolean);
     var n = 0;
     entries.forEach(function (el) {
       var ok = (topic === 'all' || el.dataset.topics.split(' ').indexOf(topic) >= 0) &&
@@ -45,6 +46,7 @@
   window.addEventListener('hashchange', function () { pick(location.hash.slice(1)); });
   q.addEventListener('input', show);
   type.addEventListener('change', show);
+  q.value = new URLSearchParams(location.search).get('q') || ''; // for example publications.html?q="Stephen Morris"
   tools.hidden = false;
   show();
   pick(location.hash.slice(1));
