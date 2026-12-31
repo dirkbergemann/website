@@ -147,7 +147,8 @@ section { padding: 76px 0; }
 .people abbr { color: var(--accent); text-decoration: none; }
 .people td { font-family: var(--sans); font-size: .92rem; color: var(--muted); }
 .people td:first-child { width: 90px; font-variant-numeric: tabular-nums; }
-.coauthors td { font-variant-numeric: tabular-nums; }
+.coauthors th a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 4px; }
+.coauthors th a:hover { color: var(--accent); text-decoration-color: currentColor; }
 
 /* about, teaching, contact */
 .about { display: grid; grid-template-columns: minmax(0, .5fr) minmax(0, 1.5fr); gap: 32px; }
