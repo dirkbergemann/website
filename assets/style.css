@@ -177,6 +177,7 @@ section { padding: 104px 0; }
 .people abbr { color: var(--accent); text-decoration: none; }
 .people td { font-family: var(--sans); font-size: .92rem; color: var(--muted); }
 .people td:first-child { width: 90px; font-variant-numeric: tabular-nums; }
+.coauthors td { font-variant-numeric: tabular-nums; }
 
 /* about, teaching, contact */
 .about { display: grid; grid-template-columns: minmax(0, .5fr) minmax(0, 1.5fr); gap: 32px; }
@@ -225,6 +226,7 @@ footer a { color: var(--band-ink); }
   .people tr { display: grid; grid-template-columns: 66px minmax(0, 1fr); padding: 10px 0; }
   .people tbody th, .people td { width: auto; padding: 0; }
   .people td:last-child { grid-column: 2; }
+  .people.coauthors tr { grid-template-columns: minmax(0, 1fr) auto; gap: 16px; }
   .pub-row label { width: 100%; }
   .pub-row input, .pub-row select { flex: 1; min-width: 0; }
   .pub-row p { margin: 0; }
