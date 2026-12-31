@@ -2,7 +2,7 @@
 
 A static site with no build step. GitHub Pages serves these files as they are.
 
-- `index.html`: all text..
+- `index.html`: all text
 - `assets/style.css`: colors, type and layout
 - `working-papers.html`: working papers only. These also appear in `publications.html` with `data-type="w"`, so add or remove a working paper in both files.
 - `co-authors.html`: made from `publications.html`. After changing papers there, run `python3 tools/build-coauthors.py`.
