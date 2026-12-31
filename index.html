@@ -139,37 +139,6 @@
   </div>
 </section>
 
-<section class="result" id="triangle">
-  <div class="wrap split">
-    <div>
-      <h2>The limits of price discrimination</h2>
-      <p class="big">Drag the point. Every division of surplus inside the triangle is achievable by some segmentation of the market.</p>
-      <p class="aside">The central result of <a href="https://campuspress.yale.edu/dirkbergemann/files/2010/11/limits.pdf">The Limits of Price Discrimination</a>, with Benjamin Brooks and Stephen Morris, <i>American Economic Review</i> 2015.</p>
-    </div>
-    <figure class="tri">
-      <svg id="triSvg" viewBox="0 0 460 400" role="group" aria-label="Interactive diagram of the surplus triangle from The Limits of Price Discrimination: every division of surplus inside the triangle is achievable by some market segmentation.">
-        <line x1="60" y1="340" x2="440" y2="340" stroke="var(--rule)" stroke-width="1.5"/>
-        <line x1="60" y1="340" x2="60" y2="20" stroke="var(--rule)" stroke-width="1.5"/>
-        <polygon id="triShape" points="150,340 420,340 150,70" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5"/>
-        <line id="gx" x1="240" y1="200" x2="240" y2="340" stroke="var(--ps)" stroke-width="1" stroke-dasharray="3 4" pointer-events="none"/>
-        <line id="gy" x1="240" y1="200" x2="60" y2="200" stroke="var(--cs)" stroke-width="1" stroke-dasharray="3 4" pointer-events="none"/>
-        <circle id="dot" cx="240" cy="200" r="7" fill="var(--accent)" stroke="var(--paper)" stroke-width="2" tabindex="0" role="slider" aria-label="Division of surplus" aria-valuemin="0" aria-valuemax="100" aria-valuenow="37"/>
-        <g font-family="Archivo, sans-serif" font-size="11" fill="var(--faint)">
-          <text x="150" y="358" text-anchor="middle">π*</text>
-          <text x="420" y="358" text-anchor="middle">W*</text>
-          <text x="54" y="74" text-anchor="end">W*−π*</text>
-          <text x="250" y="378" text-anchor="middle" letter-spacing="1.5">PRODUCER SURPLUS</text>
-          <text x="24" y="205" text-anchor="middle" transform="rotate(-90 24 205)" letter-spacing="1.5">CONSUMER SURPLUS</text>
-        </g>
-      </svg>
-      <div class="tri-readout" aria-hidden="true">
-        <span class="chip"><span class="swatch" style="background: var(--cs);"></span>Consumer&nbsp;surplus <span class="val" id="csVal"></span></span>
-        <span class="chip"><span class="swatch" style="background: var(--ps);"></span>Producer&nbsp;surplus <span class="val" id="psVal"></span></span>
-      </div>
-    </figure>
-  </div>
-</section>
-
 <section id="about">
   <div class="wrap about">
     <div class="about-text">
@@ -232,6 +201,5 @@
   <div class="wrap"><p><b>Dirk Bergemann</b>Yale University · Department of Economics</p><a href="#top">Back to top ↑</a></div>
 </footer>
 
-<script src="assets/triangle.js"></script>
 </body>
 </html>
