@@ -42,8 +42,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 h1, h2, h3 { font-weight: 400; text-wrap: balance; margin: 0; }
 h1 { font-size: clamp(2.7rem, 5.4vw, 4.6rem); letter-spacing: -.035em; line-height: .98; }
 h2 { font-size: clamp(2.1rem, 4vw, 3.4rem); letter-spacing: -.028em; line-height: 1.04; }
-.big { font-size: 1.16rem; line-height: 1.6; color: var(--muted); max-width: 38em; margin: 26px 0 0; }
-.aside { font-family: var(--sans); font-size: .86rem; line-height: 1.6; color: var(--faint); max-width: 44em; margin: 22px 0 0; overflow-wrap: anywhere; }
+.big { font-size: 1.16rem; line-height: 1.6; color: var(--muted); max-width: 38em; margin: 26px 0 0; overflow-wrap: break-word; }
+.aside { font-family: var(--sans); font-size: .86rem; line-height: 1.6; color: var(--faint); max-width: 44em; margin: 22px 0 0; }
 
 /* nav */
 nav {
