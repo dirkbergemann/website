@@ -1,10 +1,10 @@
-// Topic, type and search filters for publications.html. Without JavaScript the tools stay hidden and every paper is listed.
+// Topic, type and search filters for publications.html and the front page. Without JavaScript the tools stay hidden and every paper is listed.
 // A topic can be linked to directly, for example publications.html#auctions.
 (function () {
   var tools = document.querySelector('.pub-tools');
   var topics = tools.querySelectorAll('[data-topic]');
-  var entries = document.querySelectorAll('.entry');
-  var groups = document.querySelectorAll('.year-group');
+  var entries = document.querySelectorAll('#list .entry');
+  var groups = document.querySelectorAll('#list .year-group');
   var q = document.getElementById('q');
   var type = document.getElementById('type');
   var count = document.getElementById('count');
