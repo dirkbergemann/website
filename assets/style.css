@@ -165,6 +165,19 @@ section { padding: 104px 0; }
 .entry h3 a:hover { color: var(--accent); text-decoration: underline; }
 .entry p { font-family: var(--sans); font-size: .88rem; line-height: 1.55; color: var(--muted); margin: 5px 0 0; max-width: 62em; }
 
+/* students page */
+.names li { font-size: 1.16rem; font-weight: 500; line-height: 1.35; padding: 3px 0 10px; }
+.note { font-family: var(--sans); font-size: .88rem; color: var(--muted); margin: 6px 0 18px; max-width: 46em; }
+.people { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
+.people th, .people td { text-align: left; vertical-align: baseline; padding: 9px 20px 9px 0; }
+.people thead th { font-family: var(--sans); font-size: .82rem; font-weight: 500; color: var(--faint); }
+.people tbody tr { border-top: 1px solid var(--rule); }
+.people tbody th { width: 38%; font-size: 1.12rem; font-weight: 500; line-height: 1.35; }
+.people tbody th span { font-family: var(--sans); font-size: .82rem; font-weight: 400; color: var(--faint); display: block; }
+.people abbr { color: var(--accent); text-decoration: none; }
+.people td { font-family: var(--sans); font-size: .92rem; color: var(--muted); }
+.people td:first-child { width: 90px; font-variant-numeric: tabular-nums; }
+
 /* about, teaching, contact */
 .about { display: grid; grid-template-columns: minmax(0, .5fr) minmax(0, 1.5fr); gap: 32px; }
 .about .eyebrow { margin-top: 12px; }
@@ -208,6 +221,10 @@ footer a { color: var(--band-ink); }
   .link-row a + a { border-top: 1px solid var(--rule); }
   .page-head { padding: 48px 0 32px; }
   .year-group { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .people thead { display: none; }
+  .people tr { display: grid; grid-template-columns: 66px minmax(0, 1fr); padding: 10px 0; }
+  .people tbody th, .people td { width: auto; padding: 0; }
+  .people td:last-child { grid-column: 2; }
   .pub-row label { width: 100%; }
   .pub-row input, .pub-row select { flex: 1; min-width: 0; }
   .pub-row p { margin: 0; }
