@@ -183,6 +183,8 @@ section { padding: 104px 0; }
 /* about, teaching, contact */
 .about { display: grid; grid-template-columns: minmax(0, .5fr) minmax(0, 1.5fr); gap: 32px; }
 .about .eyebrow { margin-top: 12px; }
+.about-text { grid-column: -2 / -1; }
+.about-text h2 { font-size: 1.9rem; }
 .link-row { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); margin: 44px 0 0; border: 1px solid var(--rule); border-width: 1px 0; }
 .link-row a { font-family: var(--sans); font-size: .92rem; font-weight: 500; text-decoration: none; padding: 18px 0; }
 .link-row a:hover, .links-list a:hover { text-decoration: underline; }
