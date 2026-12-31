@@ -18,7 +18,7 @@
     var n = 0;
     entries.forEach(function (el) {
       var ok = (topic === 'all' || el.dataset.topics.split(' ').indexOf(topic) >= 0) &&
-        (type.value === 'all' || el.dataset.type === type.value) &&
+        (type.value === 'all' || el.dataset.type.split(' ').indexOf(type.value) >= 0) &&
         words.every(function (w) { return el.text.indexOf(w) >= 0; });
       el.hidden = !ok;
       if (ok) n++;
