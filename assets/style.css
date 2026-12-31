@@ -142,10 +142,10 @@ section { padding: 104px 0; }
 /* about, teaching, contact */
 .about { display: grid; grid-template-columns: minmax(0, .5fr) minmax(0, 1.5fr); gap: 32px; }
 .about .eyebrow { margin-top: 12px; }
-.link-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 44px 0 0; border: 1px solid var(--rule); border-width: 1px 0; }
+.link-row { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); margin: 44px 0 0; border: 1px solid var(--rule); border-width: 1px 0; }
 .link-row a { font-family: var(--sans); font-size: .92rem; font-weight: 500; text-decoration: none; padding: 18px 0; }
 .link-row a:hover, .links-list a:hover { text-decoration: underline; }
-.last { padding-top: 0; }
+.tint .link-row { border-color: color-mix(in srgb, var(--accent) 22%, transparent); }
 .two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 88px; }
 .two-col h2 { font-size: 1.9rem; }
 .two-col p { color: var(--muted); max-width: 34em; }
@@ -171,7 +171,6 @@ footer a { color: var(--band-ink); }
   .areas p { margin-bottom: 22px; }
   .orbits { max-width: 400px; }
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .last { padding-top: 0; }
 }
 @media (max-width: 600px) {
   .wrap { padding-left: 20px; padding-right: 20px; }
@@ -179,7 +178,7 @@ footer a { color: var(--band-ink); }
   .cards { grid-template-columns: minmax(0, 1fr); }
   .card { min-height: 240px; }
   .pub { grid-template-columns: 48px minmax(0, 1fr); gap: 12px; }
-  .link-row { grid-template-columns: minmax(0, 1fr); }
+  .link-row { grid-auto-flow: row; }
   .link-row a + a { border-top: 1px solid var(--rule); }
   html { scroll-padding-top: 88px; }
 }
